@@ -1,0 +1,6 @@
+Name: Adeyanju Ifeoluwa
+Matric Number: 22CD032107
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Pickle
+Live URL: https://winecultivarprojectadeyanjuifeoluwa22cd032107-vgxwswpxb8mvf2jr.streamlit.app/
+GitHub Repository Link: https://github.com/ife-aj/WineCultivar_Project_AdeyanjuIfeoluwa_22CD032107
